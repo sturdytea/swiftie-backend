@@ -7,8 +7,6 @@ func routes(_ app: Application) throws {
     }
 
     app.get("hello") { req async -> String in
-        "Hello, world!"
+        "Hello, world! It's Swiftieee"
     }
-
-    try app.register(collection: TodoController())
 }
